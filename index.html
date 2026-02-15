@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="screen active" id="screen1">
+        <div class="box">
+            <h2>🖕🖕🖕</h2>
+            <p class="loading-text">Loda lelo(thoda sabar kr bkl)...</p>
+            <p>🤭🥰😖😍💅</p>
+        </div>
+    </div>
+
+    <div class="screen" id="screen2">
+        <div class="box">
+            <h2 class="countdown-title">Boobs flash incoming</h2>
+
+            <div class="countdown">
+                <div><span id="days">0</span><br>Days🤭</div>
+                <div><span id="hours">0</span><br>Hours🥰</div>
+                <div><span id="minutes">0</span><br>Minutes😍</div>
+                <div><span id="seconds">0</span><br>Seconds💅</div>
+            </div>
+
+            <p class="countdown-note">
+                Directed by 'Shoto chinal'<br>
+                Created by 'Phantom(Bihari💅)' and 'Maksa(Loda like💅)'
+            </p>
+        </div>
+    </div>
+
+    <div class="screen" id="screen3">
+        <audio id="bgMusic" loop>
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="box">
+            <h1>Happy Birthday Ladle Ghop Ghop Ghop</h1>
+
+            <button class="card-button" onclick="openCard()">
+                Udhr kya dekhra lodu click kr mere p
+            </button>
+
+            <div id="tabs" class="tabs" style="display:none;">
+                <button class="tab-button" onclick="showTab('videoTab')">
+                    video dekh le lodu
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-content" id="videoTab">
+        <video controls width="100%">
+            <source src="WhatsApp Video 2026-02-14 at 8.02.08 PM.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

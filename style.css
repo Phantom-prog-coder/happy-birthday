@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+
+    background: linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ),
+    url("WhatsApp Image 2026-02-14 at 10.16.42 PM.jpeg") no-repeat center center;
+
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h1, h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #d81b60;
+}
+
+.screen{
+    display: none;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.screen.active {
+    display: flex;
+}
+
+.box {
+    background: #FF8AFF;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    margin: 0 20px;
+}
+
+.loading-text, .countdown-note {
+    color: #6a1b9a;
+    font-weight: 500;
+}
+
+.card-button,
+.tab-button {
+    background: linear-gradient(135deg, #FFD700, #D4AF37);
+    color: #fff;
+    font-weight: bold;
+    padding: 15px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.card-button:hover,
+.tab-button:hover {
+    transform: scale(1.05);
+}
+
+.countdown {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.countdown div {
+    background: #f9f9f7;
+    border-radius: 15px;
+    padding: 15px;
+    font-weight: bold;
+    color: #ad1457;
+}
+
+.tab-content {
+    display: none;
+    position: relative;
+    z-index: 3;
+    padding: 20px;
+}
+
+.confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    top: -10px;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .box {
+        padding: 25px;
+        border-radius: 20px;
+        max-width: 90%;
+    }
+
+    .countdown {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
